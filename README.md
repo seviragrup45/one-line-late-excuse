@@ -8,7 +8,7 @@ Bounty: https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-ex
 
 ## Entry
 
-> Sorry I'm late — my elevator stopped at every floor collecting side quests, and leaving early felt rude.
+> Sorry I'm late — I put my keys somewhere safe, and past me is now refusing to testify.
 
 ## Run
 
